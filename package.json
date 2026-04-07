@@ -1,0 +1,17 @@
+{
+  "name": "lab5",
+  "version": "1.0.0",
+  "description": "Unit testing practice with Jest",
+  "main": "calculator.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:coverage:watch": "jest --coverage --watch",
+    "test:no-threshold": "jest --coverage --coverageThreshold '{}'",
+    "test:ci": "jest --coverage --passWithNoTests --watchAll=false"
+  },
+  "devDependencies": {
+    "jest": "^29.5.0"
+  }
+}
